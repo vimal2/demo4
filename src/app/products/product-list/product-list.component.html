@@ -1,0 +1,6 @@
+<div>
+    <h4>Product List</h4>
+    <div *ngFor="let product of products">
+        <a [routerLink]="['/products', product.id]">{{product.name}}</a>
+    </div>
+</div>
