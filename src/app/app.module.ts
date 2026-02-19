@@ -8,6 +8,9 @@ import { ProductsComponent } from './products/products.component';
 import { ProductListComponent } from './products/product-list/product-list.component';
 import { ProductDetailComponent } from './products/product-detail/product-detail.component';
 import { ProductFormComponent } from './products/product-form/product-form.component';
+import { CounterComponent } from './counter/counter.component';
+import { ProducerComponent } from './counter/producer/producer.component';
+import { ConsumerComponent } from './counter/consumer/consumer.component';
 
 @NgModule({
   declarations: [
@@ -15,7 +18,10 @@ import { ProductFormComponent } from './products/product-form/product-form.compo
     ProductsComponent,
     ProductListComponent,
     ProductDetailComponent,
-    ProductFormComponent
+    ProductFormComponent,
+    CounterComponent,
+    ConsumerComponent,
+    ProducerComponent
   ],
   imports: [
     BrowserModule,
